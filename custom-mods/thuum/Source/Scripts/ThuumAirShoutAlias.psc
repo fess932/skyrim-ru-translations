@@ -1,0 +1,120 @@
+Scriptname ThuumAirShoutAlias extends ReferenceAlias
+{Thu'um: lets the player shout while jumping or falling.
+On the ground nothing changes - the engine handles the shout as usual.
+In the air we slide an invisible collision plate under the player's feet so the
+engine sees solid ground, then re-press the Shout key for the player. The game then
+performs a completely normal shout: vanilla spells, animation, voice and cooldown.}
+
+Activator Property PlatformBase Auto
+{Invisible collision plate (markers\misc\invisiblecollision01.nif).}
+
+Float Property PlatformLifetime = 1.6 Auto
+{Seconds the plate stays after the shout starts (long enough for Whirlwind Sprint to take off).}
+
+Float Property LandTimeout = 0.35 Auto
+{Max seconds to wait for the engine to register the landing before re-pressing the key.}
+
+Int shoutKey = -1
+Bool busy = False
+Bool keyHeld = False
+Bool injected = False
+ObjectReference platform = None
+
+Event OnInit()
+	Setup()
+EndEvent
+
+Event OnPlayerLoadGame()
+	busy = False
+	injected = False
+	Cleanup()
+	Setup()
+EndEvent
+
+Function Setup()
+	UnregisterForAllControls()
+	RegisterForControl("Shout")
+EndFunction
+
+Bool Function IsAirborne(Actor akActor)
+	Return akActor.GetAnimationVariableBool("bInJumpState")
+EndFunction
+
+Event OnControlDown(String control)
+	If control != "Shout"
+		Return
+	EndIf
+	keyHeld = True
+	If busy || Utility.IsInMenuMode()
+		Return
+	EndIf
+	Actor player = GetActorReference()
+	If !player || !IsAirborne(player) || player.IsSwimming() || player.IsOnMount()
+		Return
+	EndIf
+	If player.GetEquippedShout() == None || player.GetVoiceRecoveryTime() > 0.0
+		Return
+	EndIf
+
+	busy = True
+	injected = False
+	shoutKey = Input.GetMappedKey("Shout")
+
+	; invisible plate right under the feet, level with the world
+	platform = player.PlaceAtMe(PlatformBase, 1, False, True)
+	platform.SetAngle(0.0, 0.0, 0.0)
+	platform.SetPosition(player.GetPositionX(), player.GetPositionY(), player.GetPositionZ() - 2.0)
+	platform.EnableNoWait()
+
+	; let the engine notice the landing
+	Float waited = 0.0
+	While IsAirborne(player) && waited < LandTimeout
+		Utility.Wait(0.02)
+		waited += 0.02
+	EndWhile
+
+	If shoutKey < 0
+		FinishSoon()
+		Return
+	EndIf
+
+	injected = True
+	If keyHeld
+		; the player is still holding the key: start a real hold so the word count follows the player's hold time
+		Input.HoldKey(shoutKey)
+	Else
+		; the key was already released: a quick tap gives a one-word shout, same as on the ground
+		Input.TapKey(shoutKey)
+		injected = False
+		FinishSoon()
+	EndIf
+EndEvent
+
+Event OnControlUp(String control, Float holdTime)
+	If control != "Shout"
+		Return
+	EndIf
+	keyHeld = False
+	If busy && injected
+		injected = False
+		Input.ReleaseKey(shoutKey)
+		FinishSoon()
+	EndIf
+EndEvent
+
+Function FinishSoon()
+	RegisterForSingleUpdate(PlatformLifetime)
+EndFunction
+
+Event OnUpdate()
+	Cleanup()
+	busy = False
+EndEvent
+
+Function Cleanup()
+	If platform
+		platform.Disable()
+		platform.Delete()
+		platform = None
+	EndIf
+EndFunction
