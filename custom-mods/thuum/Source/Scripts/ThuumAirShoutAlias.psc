@@ -11,8 +11,11 @@ Activator Property PlatformBase Auto
 Float Property PlatformLifetime = 1.6 Auto
 {Seconds the plate stays after the shout starts (long enough for Whirlwind Sprint to take off).}
 
-Float Property LandTimeout = 0.35 Auto
+Float Property LandTimeout = 0.5 Auto
 {Max seconds to wait for the engine to register the landing before re-pressing the key.}
+
+Float Property PlatformScale = 4.0 Auto
+{Size multiplier for the plate.}
 
 Int shoutKey = -1
 Bool busy = False
@@ -60,20 +63,25 @@ Event OnControlDown(String control)
 	injected = False
 	shoutKey = Input.GetMappedKey("Shout")
 
-	; invisible plate right under the feet, level with the world
+	; invisible plate right under the feet, level with the world, enlarged so it still
+	; catches the player while they keep moving through the air
 	platform = player.PlaceAtMe(PlatformBase, 1, False, True)
+	platform.SetScale(PlatformScale)
 	platform.SetAngle(0.0, 0.0, 0.0)
 	platform.SetPosition(player.GetPositionX(), player.GetPositionY(), player.GetPositionZ() - 2.0)
 	platform.EnableNoWait()
 
-	; let the engine notice the landing
+	; let the engine notice the landing; keep the plate under the feet while we wait,
+	; so moving (WASD, sprint) in the air does not carry the player past it
 	Float waited = 0.0
 	While IsAirborne(player) && waited < LandTimeout
+		platform.SetPosition(player.GetPositionX(), player.GetPositionY(), player.GetPositionZ() - 2.0)
 		Utility.Wait(0.02)
 		waited += 0.02
 	EndWhile
 
-	If shoutKey < 0
+	If shoutKey < 0 || IsAirborne(player)
+		; never landed (or no key bound): do nothing rather than press a key the game would ignore
 		FinishSoon()
 		Return
 	EndIf
