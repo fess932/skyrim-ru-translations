@@ -1,0 +1,66 @@
+[
+ {
+  "original": "Air Dash",
+  "string": "Воздушный рывок",
+  "form_id": "00002F9C|Air Dash.esp",
+  "type": "MGEF FULL",
+  "index": null,
+  "editor_id": "aaaAirdashEffect"
+ },
+ {
+  "original": "Air Dash",
+  "string": "Воздушный рывок",
+  "form_id": "00002F9C|Air Dash.esp",
+  "type": "MGEF DNAM",
+  "index": null,
+  "editor_id": "aaaAirdashEffect"
+ },
+ {
+  "original": "Air Dash Explosion",
+  "string": "Взрыв воздушного рывка",
+  "form_id": "0000B2C6|Air Dash.esp",
+  "type": "MGEF FULL",
+  "index": null,
+  "editor_id": "aaaAirDashExplosionEffect"
+ },
+ {
+  "original": "Air Dash Explosion",
+  "string": "Взрыв воздушного рывка",
+  "form_id": "0000B2C6|Air Dash.esp",
+  "type": "MGEF DNAM",
+  "index": null,
+  "editor_id": "aaaAirDashExplosionEffect"
+ },
+ {
+  "original": "Air Dash",
+  "string": "Воздушный рывок",
+  "form_id": "00002F9A|Air Dash.esp",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "aaaAirDashSpell"
+ },
+ {
+  "original": "Air Dash Explosion Spell",
+  "string": "Взрыв воздушного рывка",
+  "form_id": "0000B2C7|Air Dash.esp",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "aaaAirDashExplosionSpell"
+ },
+ {
+  "original": "Air Walk",
+  "string": "Воздушный шаг",
+  "form_id": "00002F9D|Air Dash.esp",
+  "type": "ACTI FULL",
+  "index": null,
+  "editor_id": "aaaAirDash"
+ },
+ {
+  "original": "Air Dash Quest Script",
+  "string": "Воздушный рывок: скрипт",
+  "form_id": "00002FA1|Air Dash.esp",
+  "type": "QUST FULL",
+  "index": null,
+  "editor_id": "aaaAirDashQuest"
+ }
+]

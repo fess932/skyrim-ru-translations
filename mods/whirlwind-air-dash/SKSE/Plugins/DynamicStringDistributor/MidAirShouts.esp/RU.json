@@ -1,0 +1,66 @@
+[
+ {
+  "original": "MidAirShouts",
+  "string": "Крики в воздухе",
+  "form_id": "0001A7AD|MidAirShouts.esp",
+  "type": "MGEF FULL",
+  "index": null,
+  "editor_id": "AlwaysShoutActiveEffect"
+ },
+ {
+  "original": "You can shout while mid-air and swimming.",
+  "string": "Вы можете кричать в прыжке, в падении и под водой.",
+  "form_id": "0001A7AD|MidAirShouts.esp",
+  "type": "MGEF DNAM",
+  "index": null,
+  "editor_id": "AlwaysShoutActiveEffect"
+ },
+ {
+  "original": "MidAirShoutsTogglerEffect",
+  "string": "Переключатель криков в воздухе",
+  "form_id": "0001A7AE|MidAirShouts.esp",
+  "type": "MGEF FULL",
+  "index": null,
+  "editor_id": "AlwaysShoutSpellEffect"
+ },
+ {
+  "original": "MidAirShouts Toggler",
+  "string": "Переключатель криков в воздухе",
+  "form_id": "0001A7AB|MidAirShouts.esp",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "AlwaysShoutTogglerSpell"
+ },
+ {
+  "original": "Turn the MidAirShouts mod on/off",
+  "string": "Включить или выключить крики в воздухе.",
+  "form_id": "0001A7AB|MidAirShouts.esp",
+  "type": "SPEL DESC",
+  "index": null,
+  "editor_id": "AlwaysShoutTogglerSpell"
+ },
+ {
+  "original": "MidAirShouts",
+  "string": "Крики в воздухе",
+  "form_id": "0001A7AF|MidAirShouts.esp",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "AlwaysShoutActiveSpell"
+ },
+ {
+  "original": "MidAirShoutMCMConfig",
+  "string": "Крики в воздухе: настройки",
+  "form_id": "000522B1|MidAirShouts.esp",
+  "type": "QUST FULL",
+  "index": null,
+  "editor_id": "MidAirShoutMCMConfigQuest"
+ },
+ {
+  "original": "AlwaysShoutQ",
+  "string": "Крики в воздухе: служебный",
+  "form_id": "00000D62|MidAirShouts.esp",
+  "type": "QUST FULL",
+  "index": null,
+  "editor_id": "ModAlwaysShoutQuest"
+ }
+]

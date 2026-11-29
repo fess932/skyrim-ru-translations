@@ -1,0 +1,17 @@
+{
+  "slug": "whirlwind-air-dash",
+  "name": "Air Dash / Mid Air Shouts / Whirlwind Sprint",
+  "reuse_installed": true,
+  "plugins": [
+    "Air Dash.esp",
+    "Mid Air Whirlwind Sprint.esp",
+    "MidAirShouts.esp",
+    "WhirlwindSprintVoiceWorkaround.esp"
+  ],
+  "sources": {
+    "Air Dash.esp": "Air Dash",
+    "Mid Air Whirlwind Sprint.esp": "Air Dash Whirlwind Sprint",
+    "MidAirShouts.esp": "Mid Air Shouts",
+    "WhirlwindSprintVoiceWorkaround.esp": "Whirlwind Sprint Delayed Voice Fix"
+  }
+}

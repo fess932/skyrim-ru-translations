@@ -1,0 +1,42 @@
+[
+ {
+  "original": "Whirlwind Sprint Damage Workaround",
+  "string": "Стремительный рывок: защита от урона",
+  "form_id": "00000800|WhirlwindSprintVoiceWorkaround.esp",
+  "type": "MGEF FULL",
+  "index": null,
+  "editor_id": "VoiceWhirlwindWorkaround"
+ },
+ {
+  "original": "Workaround invulnerability effect to prevent damage from delaying second and third words.",
+  "string": "Временная неуязвимость, чтобы второе и третье слово Крика не запаздывали.",
+  "form_id": "00000800|WhirlwindSprintVoiceWorkaround.esp",
+  "type": "MGEF DNAM",
+  "index": null,
+  "editor_id": "VoiceWhirlwindWorkaround"
+ },
+ {
+  "original": "Whirlwind Sprint 1",
+  "string": "Стремительный рывок 1",
+  "form_id": "0002F7BE|Skyrim.esm",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "VoiceWhirlwindSprint1"
+ },
+ {
+  "original": "Whirlwind Sprint 2",
+  "string": "Стремительный рывок 2",
+  "form_id": "0002F7BF|Skyrim.esm",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "VoiceWhirlwindSprint2"
+ },
+ {
+  "original": "Whirlwind Sprint 3",
+  "string": "Стремительный рывок 3",
+  "form_id": "0002F7C0|Skyrim.esm",
+  "type": "SPEL FULL",
+  "index": null,
+  "editor_id": "VoiceWhirlwindSprint3"
+ }
+]
