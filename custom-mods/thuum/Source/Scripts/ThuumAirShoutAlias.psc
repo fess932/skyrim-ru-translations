@@ -8,14 +8,17 @@ performs a completely normal shout: vanilla spells, animation, voice and cooldow
 Activator Property PlatformBase Auto
 {Invisible collision plate (markers\misc\invisiblecollision01.nif).}
 
-Float Property PlatformLifetime = 1.6 Auto
+Float Property PlatformLifetime = 1.0 Auto
 {Seconds the plate stays after the shout starts (long enough for Whirlwind Sprint to take off).}
 
-Float Property LandTimeout = 0.5 Auto
+Float Property LandTimeout = 0.8 Auto
 {Max seconds to wait for the engine to register the landing before re-pressing the key.}
 
-Float Property PlatformScale = 4.0 Auto
+Float Property PlatformScale = 3.0 Auto
 {Size multiplier for the plate.}
+
+Float Property PlateHeight = 16.0 Auto
+{Height of the unscaled plate (its origin is at the bottom). The plate is placed entirely below the feet.}
 
 Int shoutKey = -1
 Bool busy = False
@@ -67,15 +70,17 @@ Event OnControlDown(String control)
 	; catches the player while they keep moving through the air
 	platform = player.PlaceAtMe(PlatformBase, 1, False, True)
 	platform.SetScale(PlatformScale)
-	platform.SetAngle(0.0, 0.0, 0.0)
-	platform.SetPosition(player.GetPositionX(), player.GetPositionY(), player.GetPositionZ() - 2.0)
+	platform.SetAngle(0.0, 0.0, player.GetAngleZ())  ; long side along the facing direction
+	Float plateZ = player.GetPositionZ() - PlateHeight * PlatformScale - 1.0
+	platform.SetPosition(player.GetPositionX(), player.GetPositionY(), plateZ)
 	platform.EnableNoWait()
 
 	; let the engine notice the landing; keep the plate under the feet while we wait,
 	; so moving (WASD, sprint) in the air does not carry the player past it
 	Float waited = 0.0
 	While IsAirborne(player) && waited < LandTimeout
-		platform.SetPosition(player.GetPositionX(), player.GetPositionY(), player.GetPositionZ() - 2.0)
+		; follow horizontally only; the height stays put so the player can actually land on it
+		platform.SetPosition(player.GetPositionX(), player.GetPositionY(), plateZ)
 		Utility.Wait(0.02)
 		waited += 0.02
 	EndWhile
