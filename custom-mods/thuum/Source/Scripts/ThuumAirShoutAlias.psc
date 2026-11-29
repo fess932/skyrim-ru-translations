@@ -20,6 +20,12 @@ Float Property PlatformScale = 3.0 Auto
 Float Property PlateHeight = 16.0 Auto
 {Height of the unscaled plate (its origin is at the bottom). The plate is placed entirely below the feet.}
 
+Shout Property WhirlwindSprintShout Auto
+{Vanilla Whirlwind Sprint.}
+
+Float Property SprintShoutDash = 0.6 Auto
+{Seconds after releasing Shout before the run state is ended (about the length of the dash).}
+
 Int shoutKey = -1
 Bool busy = False
 Bool keyHeld = False
@@ -113,7 +119,23 @@ Event OnControlUp(String control, Float holdTime)
 		Input.ReleaseKey(shoutKey)
 		FinishSoon()
 	EndIf
+	FinishSprintShout()
 EndEvent
+
+; Whirlwind Sprint speaks its first word when the shout starts and the remaining words when the
+; dash ends. With Sprint held, the dash flows straight into running, so the game keeps waiting
+; and only says the rest once you let go of Sprint. Ending the run state right after the dash
+; lets the shout finish at once; with Sprint still held the run resumes immediately.
+Function FinishSprintShout()
+	Actor player = GetActorReference()
+	If !player || !WhirlwindSprintShout || player.GetEquippedShout() != WhirlwindSprintShout
+		Return
+	EndIf
+	Utility.Wait(SprintShoutDash)
+	If player.IsSprinting()
+		Debug.SendAnimationEvent(player, "SprintStop")
+	EndIf
+EndFunction
 
 Function FinishSoon()
 	RegisterForSingleUpdate(PlatformLifetime)

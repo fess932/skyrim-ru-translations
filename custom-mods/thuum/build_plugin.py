@@ -68,7 +68,8 @@ plate = record('ACTI', FID_PLATE,
 
 # --- QUST with alias script
 prop_platform = wstr('PlatformBase') + struct.pack('<BB', 1, 1) + struct.pack('<HhI', 0, -1, FID_PLATE)
-alias_script = wstr('ThuumAirShoutAlias') + struct.pack('<B', 0) + struct.pack('<H', 1) + prop_platform
+prop_sprint = wstr('WhirlwindSprintShout') + struct.pack('<BB', 1, 1) + struct.pack('<HhI', 0, -1, 0x0002F7BA)
+alias_script = wstr('ThuumAirShoutAlias') + struct.pack('<B', 0) + struct.pack('<H', 2) + prop_platform + prop_sprint
 alias_entry = struct.pack('<HhI', 0, 0, FID_QUEST)          # object: unused, alias id 0, quest
 alias_entry += struct.pack('<hhH', 5, 2, 1) + alias_script   # version, objFormat, scriptCount
 vmad = struct.pack('<hhH', 5, 2, 0)                          # no quest-level scripts
