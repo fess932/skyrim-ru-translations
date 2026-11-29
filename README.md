@@ -41,7 +41,6 @@
 | Haafstad and the Border of High Rock | - | `mods/haafstad` (Jehanna.esp; `RU_haafstad.json`) |
 | [Character Menu SE](https://www.nexusmods.com/skyrimspecialedition/mods/173074) | 1.2.1 | `mods/character-menu-se` (файл перевода интерфейса) |
 | [HDT-SMP Racemenu Hairs and Wigs (Xing)](https://www.nexusmods.com/skyrimspecialedition/mods/43120) | 1.21 | `mods/xing-smp-hair` (`RU_xing-smp-hair.json`) |
-| [Air Dash Whirlwind Sprint](https://www.nexusmods.com/skyrimspecialedition/mods/87051) + Air Dash, Mid Air Shouts, Whirlwind Sprint Delayed Voice Fix | - | `mods/whirlwind-air-dash` (`RU_whirlwind-air-dash.json`) |
 
 ## Как устроен перевод
 
