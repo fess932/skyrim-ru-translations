@@ -1,0 +1,42 @@
+[
+ {
+  "original": "[HH] Short Bob",
+  "string": "[HH] Парик \"Короткое каре\"",
+  "form_id": "0000081B|Xing SMP Hairs and Wigs - HHairstyles.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_HH_ShortBob"
+ },
+ {
+  "original": "[HH] Short Bob Side Swept",
+  "string": "[HH] Парик \"Короткое каре набок\"",
+  "form_id": "0000081C|Xing SMP Hairs and Wigs - HHairstyles.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_HH_ShortBobSideSwept"
+ },
+ {
+  "original": "[HH] Short Bob Tucked",
+  "string": "[HH] Парик \"Короткое каре за ушами\"",
+  "form_id": "0000081D|Xing SMP Hairs and Wigs - HHairstyles.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_HH_ShortBobTucked"
+ },
+ {
+  "original": "[HH] Ponytail Side Swept",
+  "string": "[HH] Парик \"Хвост набок\"",
+  "form_id": "0000081F|Xing SMP Hairs and Wigs - HHairstyles.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_HH_PonytailSideSwept"
+ },
+ {
+  "original": "[HH] Ponytail",
+  "string": "[HH] Парик \"Хвост\"",
+  "form_id": "00000800|Xing SMP Hairs and Wigs - HHairstyles.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_HH_PonytailArmor"
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "slug": "xing-smp-hair",
+  "name": "HDT-SMP Racemenu Hairs and Wigs (Xing)",
+  "reuse_installed": true,
+  "plugins": [
+    "Xing SMP Hairs and Wigs - Dint999.esp",
+    "Xing SMP Hairs and Wigs - Fuse.esp",
+    "Xing SMP Hairs and Wigs - HHairstyles.esp"
+  ],
+  "sources": {
+    "Xing SMP Hairs and Wigs - Dint999.esp": "HDT-SMP Racemenu Hairs and Wigs (Xing)",
+    "Xing SMP Hairs and Wigs - Fuse.esp": "HDT-SMP Racemenu Hairs and Wigs (Xing)",
+    "Xing SMP Hairs and Wigs - HHairstyles.esp": "HDT-SMP Racemenu Hairs and Wigs (Xing)"
+  }
+}

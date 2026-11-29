@@ -1,0 +1,50 @@
+[
+ {
+  "original": "[Fuse] Alesso Cookie",
+  "string": "[Fuse] Парик \"Печенье Алессо\"",
+  "form_id": "00000807|Xing SMP Hairs and Wigs - Fuse.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Fuse_AlessoCookieArmor"
+ },
+ {
+  "original": "[Fuse] Nightcrawler",
+  "string": "[Fuse] Парик \"Ночной ползун\"",
+  "form_id": "00000809|Xing SMP Hairs and Wigs - Fuse.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Fuse_NightcrawlerArmor"
+ },
+ {
+  "original": "[Fuse] Nightcrawler Puch",
+  "string": "[Fuse] Парик \"Ночной ползун\" (пучок)",
+  "form_id": "0000080A|Xing SMP Hairs and Wigs - Fuse.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Fuse_NightcrawlerPuchArmor"
+ },
+ {
+  "original": "[Fuse] Nightcrawler Straight",
+  "string": "[Fuse] Парик \"Ночной ползун\" (прямые)",
+  "form_id": "0000080B|Xing SMP Hairs and Wigs - Fuse.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Fuse_NightcrawlerStraightArmor"
+ },
+ {
+  "original": "[Fuse] Sintiklia MR",
+  "string": "[Fuse] Парик \"Синтиклия MR\"",
+  "form_id": "0000080C|Xing SMP Hairs and Wigs - Fuse.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Fuse_SintikliaMRArmor"
+ },
+ {
+  "original": "[Fuse] SG35",
+  "string": "[Fuse] Парик \"SG35\"",
+  "form_id": "00000811|Xing SMP Hairs and Wigs - Fuse.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Fuse_SG35Armor"
+ }
+]

@@ -1,0 +1,746 @@
+[
+ {
+  "original": "[SG] Misa",
+  "string": "[SG] Парик \"Миса\"",
+  "form_id": "00000817|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGMisaWigHDT"
+ },
+ {
+  "original": "[SG] Misa2",
+  "string": "[SG] Парик \"Миса 2\"",
+  "form_id": "00000819|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGMisa2WigHDT"
+ },
+ {
+  "original": "[KS] Chain Reaction",
+  "string": "[KS] Парик \"Цепная реакция\"",
+  "form_id": "0000083C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_ChainReaction_WigHDT"
+ },
+ {
+  "original": "[KS] Eden",
+  "string": "[KS] Парик \"Эдем\"",
+  "form_id": "00000840|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Eden_WigHDT"
+ },
+ {
+  "original": "[KS] Renata",
+  "string": "[KS] Парик \"Рената\"",
+  "form_id": "00000844|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Renata_WigHDT"
+ },
+ {
+  "original": "[KS] Somali",
+  "string": "[KS] Парик \"Сомали\"",
+  "form_id": "0000084C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Somali_WigHDT"
+ },
+ {
+  "original": "[KS] BlackBullet",
+  "string": "[KS] Парик \"Черная пуля\"",
+  "form_id": "0000085E|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_BlackBullet_WigHDT"
+ },
+ {
+  "original": "[KS] Shepherd",
+  "string": "[KS] Парик \"Пастушка\"",
+  "form_id": "00000862|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Shepherd_WigHDT"
+ },
+ {
+  "original": "[KS] Sunshine",
+  "string": "[KS] Парик \"Солнышко\"",
+  "form_id": "00000866|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Sunshine_WigHDT"
+ },
+ {
+  "original": "[KS] Venus",
+  "string": "[KS] Парик \"Венера\"",
+  "form_id": "0000086A|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Venus_WigHDT"
+ },
+ {
+  "original": "[KS] Sparks",
+  "string": "[KS] Парик \"Искры\"",
+  "form_id": "00000877|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Sparks_WigHDT"
+ },
+ {
+  "original": "[SG] Haircoolsims89",
+  "string": "[SG] Парик \"Haircoolsims89\"",
+  "form_id": "00000880|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_haircoolsims89_WigHDT"
+ },
+ {
+  "original": "[KS] Sky084",
+  "string": "[KS] Парик \"Sky084\"",
+  "form_id": "00000884|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Sky084_WigHDT"
+ },
+ {
+  "original": "[KS] Butterfly098",
+  "string": "[KS] Парик \"Бабочка 098\"",
+  "form_id": "00000888|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Butterfly098_WigHDT"
+ },
+ {
+  "original": "[KS] Dawn",
+  "string": "[KS] Парик \"Рассвет\"",
+  "form_id": "00000893|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Dawn_WigHDT"
+ },
+ {
+  "original": "[KS] SailAway",
+  "string": "[KS] Парик \"Уплыть\"",
+  "form_id": "0000089A|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_SailAway_WigHDT"
+ },
+ {
+  "original": "[SG] Ginko02",
+  "string": "[SG] Парик \"Гинкго 02\"",
+  "form_id": "0000089F|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGhairginko02WigHDT"
+ },
+ {
+  "original": "[KS] Kaysa",
+  "string": "[KS] Парик \"Кайса\"",
+  "form_id": "000008A8|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Kaysa_WigHDT"
+ },
+ {
+  "original": "[KS] Blossom Story",
+  "string": "[KS] Парик \"Цветущая история\"",
+  "form_id": "000008AF|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_BlossomStory_WigHDT"
+ },
+ {
+  "original": "[KS] Siren Forest",
+  "string": "[KS] Парик \"Лес сирен\"",
+  "form_id": "000008B6|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_SirenForest_WigHDT"
+ },
+ {
+  "original": "[KS] Steammist",
+  "string": "[KS] Парик \"Пар и туман\"",
+  "form_id": "000008BD|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Steammist_WigHDT"
+ },
+ {
+  "original": "[KS] Dreamgirl",
+  "string": "[KS] Парик \"Девушка мечты\"",
+  "form_id": "000008C4|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Dreamgirl_WigHDT"
+ },
+ {
+  "original": "[KS] Anchor",
+  "string": "[KS] Парик \"Якорь\"",
+  "form_id": "000008CB|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Anchor_WigHDT"
+ },
+ {
+  "original": "[KS] Aquaria",
+  "string": "[KS] Парик \"Аквария\"",
+  "form_id": "000008D2|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Aquaria_WigHDT"
+ },
+ {
+  "original": "[KS] Mhysa",
+  "string": "[KS] Парик \"Мхиса\"",
+  "form_id": "000008DA|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Mhysa_WigHDT"
+ },
+ {
+  "original": "[KS] Dracarys",
+  "string": "[KS] Парик \"Дракарис\"",
+  "form_id": "000008E1|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Dracarys_WigHDT"
+ },
+ {
+  "original": "[KS] Cambrian",
+  "string": "[KS] Парик \"Кембрий\"",
+  "form_id": "000008E8|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Cambrian_WigHDT"
+ },
+ {
+  "original": "[KS] Daydream",
+  "string": "[KS] Парик \"Грезы\"",
+  "form_id": "000008EF|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Daydream_WigHDT"
+ },
+ {
+  "original": "[KS] Clover",
+  "string": "[KS] Парик \"Клевер\"",
+  "form_id": "000008F6|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Clover_WigHDT"
+ },
+ {
+  "original": "[KS] Galactic",
+  "string": "[KS] Парик \"Галактика\"",
+  "form_id": "000008FD|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Galactic_WigHDT"
+ },
+ {
+  "original": "[KS] Soundwave",
+  "string": "[KS] Парик \"Звуковая волна\"",
+  "form_id": "00000904|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Soundwave_WigHDT"
+ },
+ {
+  "original": "[KS] Temptress",
+  "string": "[KS] Парик \"Соблазнительница\"",
+  "form_id": "0000090C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Temptress_WigHDT"
+ },
+ {
+  "original": "[KS] Spectrum",
+  "string": "[KS] Парик \"Спектр\"",
+  "form_id": "0000090E|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Spectrum_WigHDT"
+ },
+ {
+  "original": "[KS] Firenze",
+  "string": "[KS] Парик \"Флоренция\"",
+  "form_id": "00000919|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Firenze_WigHDT"
+ },
+ {
+  "original": "[KS] Hourglass",
+  "string": "[KS] Парик \"Песочные часы\"",
+  "form_id": "00000920|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Hourglass_WigHDT"
+ },
+ {
+  "original": "[KS] Equanimity",
+  "string": "[KS] Парик \"Невозмутимость\"",
+  "form_id": "00000927|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Equanimity_WigHDT"
+ },
+ {
+  "original": "[KS] Gem",
+  "string": "[KS] Парик \"Самоцвет\"",
+  "form_id": "0000092E|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Gem_WigHDT"
+ },
+ {
+  "original": "[KS] Veneris",
+  "string": "[KS] Парик \"Венерис\"",
+  "form_id": "00000935|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Veneris_WigHDT"
+ },
+ {
+  "original": "[SG] Sidebraids",
+  "string": "[SG] Парик \"Косы набок\"",
+  "form_id": "0000093C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGhairsidebraidsWigHDT"
+ },
+ {
+  "original": "[KS] Shieldmaiden",
+  "string": "[KS] Парик \"Щитоносица\"",
+  "form_id": "00000944|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Shieldmaiden_WigHDT"
+ },
+ {
+  "original": "[KS] Sky207",
+  "string": "[KS] Парик \"Sky207\"",
+  "form_id": "00000948|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Sky207_WigHDT"
+ },
+ {
+  "original": "[KS] DragonStone",
+  "string": "[KS] Парик \"Камень дракона\"",
+  "form_id": "00000951|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_DragonStone_WigHDT"
+ },
+ {
+  "original": "[KS] Amber Lights",
+  "string": "[KS] Парик \"Янтарные огни\"",
+  "form_id": "00000801|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KSAmberLWigHDT"
+ },
+ {
+  "original": "[KS] Hello",
+  "string": "[KS] Парик \"Привет\"",
+  "form_id": "00000814|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KSHelloWigHDT"
+ },
+ {
+  "original": "[HG] Wen",
+  "string": "[HG] Парик \"Вэнь\"",
+  "form_id": "00000969|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Wen_WigHDT"
+ },
+ {
+  "original": "[KS] Fragile",
+  "string": "[KS] Парик \"Хрупкость\"",
+  "form_id": "0000096D|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Fragile_WigHDT"
+ },
+ {
+  "original": "[SG] Lovelution",
+  "string": "[SG] Парик \"Лавлюшн\"",
+  "form_id": "00000976|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGhairlovelutionWigHDT"
+ },
+ {
+  "original": "[HG] Wing614",
+  "string": "[HG] Парик \"Крыло 614\"",
+  "form_id": "00000980|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Wing614_WigHDT"
+ },
+ {
+  "original": "[HG] Krissi",
+  "string": "[HG] Парик \"Крисси\"",
+  "form_id": "00000984|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_LetsFrompiNu_WigHDT"
+ },
+ {
+  "original": "[SG] hair25",
+  "string": "[SG] Парик \"Hair25\"",
+  "form_id": "0000098E|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGhair25WigHDT"
+ },
+ {
+  "original": "[KS] Sleeper",
+  "string": "[KS] Парик \"Соня\"",
+  "form_id": "00000995|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Sleeper_WigHDT"
+ },
+ {
+  "original": "[SG] Wildsoul",
+  "string": "[SG] Парик \"Дикая душа\"",
+  "form_id": "0000099D|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGhairWildsoulWigHDT"
+ },
+ {
+  "original": "[KS] Heartquake",
+  "string": "[KS] Парик \"Сердцетрясение\"",
+  "form_id": "000009A1|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Heartquake_WigHDT"
+ },
+ {
+  "original": "[HG] Vipress",
+  "string": "[HG] Парик \"Гадюка\"",
+  "form_id": "000009AA|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Vipress_WigHDT"
+ },
+ {
+  "original": "[HG] Vipress (no limits)",
+  "string": "[HG] Парик \"Гадюка\" (без ограничений)",
+  "form_id": "000009AE|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Vipress2_WigHDT"
+ },
+ {
+  "original": "[HG] Esmerald",
+  "string": "[HG] Парик \"Эсмеральда\"",
+  "form_id": "000009B7|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Esmerald_WigHDT"
+ },
+ {
+  "original": "[SG] hairpg4385",
+  "string": "[SG] Парик \"Hairpg4385\"",
+  "form_id": "000009BE|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_SGhairpg4385WigHDT"
+ },
+ {
+  "original": "[HG] Lena",
+  "string": "[HG] Парик \"Лена\"",
+  "form_id": "000009CA|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Lena_WigHDT"
+ },
+ {
+  "original": "[HG] Gorum",
+  "string": "[HG] Парик \"Горум\"",
+  "form_id": "000009CE|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Gorum_WigHDT"
+ },
+ {
+  "original": "[KS] Tsugumi 1",
+  "string": "[KS] Парик \"Цугуми 1\"",
+  "form_id": "000009D2|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Tsugumi1_WigHDT"
+ },
+ {
+  "original": "[KS] Tsugumi 2",
+  "string": "[KS] Парик \"Цугуми 2\"",
+  "form_id": "000009D6|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Tsugumi2_WigHDT"
+ },
+ {
+  "original": "[KS] Tsugumi 3",
+  "string": "[KS] Парик \"Цугуми 3\"",
+  "form_id": "000009DA|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Tsugumi3_WigHDT"
+ },
+ {
+  "original": "[HG] Emori",
+  "string": "[HG] Парик \"Эмори\"",
+  "form_id": "000009E9|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Emori_WigHDT"
+ },
+ {
+  "original": "[KS] Glow",
+  "string": "[KS] Парик \"Сияние\"",
+  "form_id": "000009F0|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Glow_WigHDT"
+ },
+ {
+  "original": "[HG] Lisa",
+  "string": "[HG] Парик \"Лиза\"",
+  "form_id": "00000958|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Lisa_WigHDT"
+ },
+ {
+  "original": "[KS] Peppermint",
+  "string": "[KS] Парик \"Мята\"",
+  "form_id": "00000961|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Peppermint_WigHDT"
+ },
+ {
+  "original": "[HG] Wing722",
+  "string": "[HG] Парик \"Крыло 722\"",
+  "form_id": "00000A03|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Wing722_WigHDT"
+ },
+ {
+  "original": "[HG] Wing1111",
+  "string": "[HG] Парик \"Крыло 1111\"",
+  "form_id": "00000A0F|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Wing1111_WigHDT"
+ },
+ {
+  "original": "[HG] Focus2",
+  "string": "[HG] Парик \"Фокус 2\"",
+  "form_id": "00000A13|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Focus2_WigHDT"
+ },
+ {
+  "original": "[HG] Focus",
+  "string": "[HG] Парик \"Фокус\"",
+  "form_id": "00000A17|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Focus_WigHDT"
+ },
+ {
+  "original": "[HG] Peach",
+  "string": "[HG] Парик \"Персик\"",
+  "form_id": "00000A24|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Peach_WigHDT"
+ },
+ {
+  "original": "[HG] GuineaPigBow",
+  "string": "[HG] Парик \"Морская свинка\" (бант)",
+  "form_id": "00000A28|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_GuineaPigBow_WigHDT"
+ },
+ {
+  "original": "[HG] GuineaPig",
+  "string": "[HG] Парик \"Морская свинка\"",
+  "form_id": "00000A2C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_GuineaPig_WigHDT"
+ },
+ {
+  "original": "[HG] NoFrauds",
+  "string": "[HG] Парик \"Без обмана\"",
+  "form_id": "00000A39|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_NoFrauds_WigHDT"
+ },
+ {
+  "original": "[HG] Wing109",
+  "string": "[HG] Парик \"Крыло 109\"",
+  "form_id": "00000A3D|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Wing109_WigHDT"
+ },
+ {
+  "original": "[HG] Wing109 2",
+  "string": "[HG] Парик \"Крыло 109\" 2",
+  "form_id": "00000A41|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_Wing109_2_WigHDT"
+ },
+ {
+  "original": "[HG] ColdHeart",
+  "string": "[HG] Парик \"Холодное сердце\"",
+  "form_id": "00000A45|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_ColdHeart_WigHDT"
+ },
+ {
+  "original": "[HG] ColdHeart2",
+  "string": "[HG] Парик \"Холодное сердце 2\"",
+  "form_id": "00000A49|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_ColdHeart2_WigHDT"
+ },
+ {
+  "original": "[KS] Titanium",
+  "string": "[KS] Парик \"Титан\"",
+  "form_id": "00000D64|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KSTitaniumWigHDT"
+ },
+ {
+  "original": "[KS] Runaway",
+  "string": "[KS] Парик \"Беглянка\"",
+  "form_id": "00000D66|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KSRunawayWigHDT"
+ },
+ {
+  "original": "[KS] Caramella",
+  "string": "[KS] Парик \"Карамелла\"",
+  "form_id": "0000080E|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KSCaramellaWigHDT"
+ },
+ {
+  "original": "[KS] CraxyLove",
+  "string": "[KS] Парик \"Безумная любовь\"",
+  "form_id": "00000811|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KSCraxyLoveWigHDT"
+ },
+ {
+  "original": "[KS] Sky161",
+  "string": "[KS] Парик \"Sky161\"",
+  "form_id": "000009F7|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_KS_Sky161_WigHDT"
+ },
+ {
+  "original": "[HG] FlyingMinaj",
+  "string": "[HG] Парик \"Летящая Минаж\"",
+  "form_id": "000009FF|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "ARMO FULL",
+  "index": null,
+  "editor_id": "_Dint_HG_FlyingMinaj_WigHDT"
+ },
+ {
+  "original": "SG Hairs Book",
+  "string": "Книга причесок SG",
+  "form_id": "0000081D|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK FULL",
+  "index": null,
+  "editor_id": "_dintSGBookforCraft"
+ },
+ {
+  "original": "<p align='center'><font face='$HandwrittenFont'><font size='18'>\r\n\r\n    Take this book with you.  for SG Hairdos.\r\n\r\n \r\n</font></p>",
+  "string": "<p align='center'><font face='$HandwrittenFont'><font size='18'>\r\n\r\n    Возьми эту книгу с собой. Для причесок SG.\r\n\r\n \r\n</font></p>",
+  "form_id": "0000081D|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK DESC",
+  "index": null,
+  "editor_id": "_dintSGBookforCraft"
+ },
+ {
+  "original": "Book for Crafting",
+  "string": "Книга для создания",
+  "form_id": "0000081D|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK CNAM",
+  "index": null,
+  "editor_id": "_dintSGBookforCraft"
+ },
+ {
+  "original": "HG Hairs Book",
+  "string": "Книга причесок HG",
+  "form_id": "0000095B|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK FULL",
+  "index": null,
+  "editor_id": "_dintHGBookforCraft"
+ },
+ {
+  "original": "<p align='center'><font face='$HandwrittenFont'><font size='18'>\r\n\r\n   Take this book with you.  for HG Hairdos.\r\n\r\n \r\n</font></p>",
+  "string": "<p align='center'><font face='$HandwrittenFont'><font size='18'>\r\n\r\n   Возьми эту книгу с собой. Для причесок HG.\r\n\r\n \r\n</font></p>",
+  "form_id": "0000095B|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK DESC",
+  "index": null,
+  "editor_id": "_dintHGBookforCraft"
+ },
+ {
+  "original": "Book for Crafting",
+  "string": "Книга для создания",
+  "form_id": "0000095B|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK CNAM",
+  "index": null,
+  "editor_id": "_dintHGBookforCraft"
+ },
+ {
+  "original": "KS Hairs Book",
+  "string": "Книга причесок KS",
+  "form_id": "0000081C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK FULL",
+  "index": null,
+  "editor_id": "_dintKSBookforCraft"
+ },
+ {
+  "original": "<p align='center'><font face='$HandwrittenFont'><font size='18'>\r\n\r\n    Take this book with you.  for KS Hairdos.\r\n\r\n \r\n</font></p>",
+  "string": "<p align='center'><font face='$HandwrittenFont'><font size='18'>\r\n\r\n    Возьми эту книгу с собой. Для причесок KS.\r\n\r\n \r\n</font></p>",
+  "form_id": "0000081C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK DESC",
+  "index": null,
+  "editor_id": "_dintKSBookforCraft"
+ },
+ {
+  "original": "Book for Crafting",
+  "string": "Книга для создания",
+  "form_id": "0000081C|Xing SMP Hairs and Wigs - Dint999.esp",
+  "type": "BOOK CNAM",
+  "index": null,
+  "editor_id": "_dintKSBookforCraft"
+ }
+]
