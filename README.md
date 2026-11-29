@@ -40,6 +40,7 @@
 | [Olenveld](https://nexusmods.com/skyrimspecialedition/mods/133579) | - | `mods/olenveld` (`RU_olenveld.json`) |
 | Haafstad and the Border of High Rock | - | `mods/haafstad` (Jehanna.esp; `RU_haafstad.json`) |
 | [Character Menu SE](https://www.nexusmods.com/skyrimspecialedition/mods/173074) | 1.2.1 | `mods/character-menu-se` (файл перевода интерфейса) |
+| [HDT-SMP Racemenu Hairs and Wigs (Xing)](https://www.nexusmods.com/skyrimspecialedition/mods/43120) | 1.21 | `mods/xing-smp-hair` (`RU_xing-smp-hair.json`) |
 
 ## Как устроен перевод
 
